@@ -4,7 +4,7 @@ public class Task2 {
     public static void main(String[] args) {   // ← ось головний метод, який запускається
 
         String name = "Ярослав";
-        int age = 22;
+        int age = 18;
         double weight = 80.87;
         boolean isEmployed = true;
 
